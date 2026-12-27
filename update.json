@@ -1,0 +1,9 @@
+{
+  "latest": 1,
+  "title": "Доступно обновление",
+  "message": "Вышла новая версия TikTok Dark ({version}). Скачай её в Telegram-канале.",
+  "button": "Открыть Telegram",
+  "later": "Позже",
+  "telegram": "https://t.me/tiktokdarkmod",
+  "force": false
+}
